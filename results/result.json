@@ -1,0 +1,17 @@
+{
+ "name": "rob4_ge_act",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.488,
+ "chance": 0.8008,
+ "first10_loss": 0.87418,
+ "last10_loss": 0.32575,
+ "gpu_h": 0.172,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 17:13",
+ "notes": "GE-Act (Genie Envisioner, Liao et al. 2025): pre-trained video transformer and a parallel action transformer that reads it block by block, action denoising only in the test; open loop, normalised actions; with the images of other frames 0.9878 (information); 20.6 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.3 GiB; seed 777"
+}
